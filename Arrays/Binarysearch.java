@@ -1,5 +1,5 @@
 package Arrays;
-
+import java.util.*;
 public class Binarysearch {
     public static int binarySearch(int arr[], int key){
         int start = 0;
