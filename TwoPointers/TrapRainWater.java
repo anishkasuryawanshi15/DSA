@@ -1,4 +1,4 @@
-package Arrays;
+package TwoPointers;
 import java.util.*;
 public class TrapRainWater {
     public static int trappedRainWater(int height[]){
